@@ -18,3 +18,5 @@ winget install -e --id Python.Python.3.12
  	python 0 crack.py
 
 
+
+
